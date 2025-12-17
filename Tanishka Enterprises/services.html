@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Services - Tanishka Enterprises</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .service-card {
+      background: #fff5f5;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(255,0,0,0.15);
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+
+    .service-image {
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .service-content {
+      padding: 20px;
+    }
+
+    .service-content h3 {
+      color: #b10000;
+      margin-bottom: 8px;
+    }
+
+    .service-content p {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    .booking-form input, 
+    .booking-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .booking-form button {
+      width: 100%;
+      background: linear-gradient(135deg, #8b0000, #ff1f1f);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    @media(max-width:900px){
+      .services-grid { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media(max-width:600px){
+      .services-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Tanishka Enterprises</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html" style="text-decoration:underline;">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Our Professional Cleaning Services</h1>
+
+  <div class="services-grid">
+
+    <!-- Service 1 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="img/Deep Cleaning.png" alt="Deep Cleaning">
+      </div>
+      <div class="service-content">
+        <h3>Deep Cleaning</h3>
+        <p>Thorough cleaning of floors, walls, ceilings, furniture, and hard-to-reach areas using professional tools.</p>
+        <form class="booking-form" onsubmit="return sendToWhatsApp(event, 'Deep Cleaning')">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="date" name="date" required>
+          <textarea name="address" placeholder="Your Address"></textarea>
+          <button type="submit">Book Deep Cleaning</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="img/Sofa Cleaning.png" alt="Sofa & Carpet Cleaning">
+      </div>
+      <div class="service-content">
+        <h3>Sofa & Carpet Cleaning</h3>
+        <p>Deep cleaning of sofas and carpets using steam and vacuum technology for stain and odor removal.</p>
+        <form class="booking-form" onsubmit="return sendToWhatsApp(event, 'Sofa & Carpet Cleaning')">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="date" name="date" required>
+          <textarea name="address" placeholder="Your Address"></textarea>
+          <button type="submit">Book Sofa & Carpet</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="img/Floor Cleaning & Polishing.png" alt="Floor Cleaning & Polishing">
+      </div>
+      <div class="service-content">
+        <h3>Floor Cleaning & Polishing</h3>
+        <p>Professional cleaning and polishing of marble, tiles, granite, and wooden floors for long-lasting shine.</p>
+        <form class="booking-form" onsubmit="return sendToWhatsApp(event, 'Floor Cleaning & Polishing')">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="date" name="date" required>
+          <textarea name="address" placeholder="Your Address"></textarea>
+          <button type="submit">Book Floor Service</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Service 4 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="img/Housekeeping Services.png" alt="Housekeeping Services">
+      </div>
+      <div class="service-content">
+        <h3>Housekeeping Services</h3>
+        <p>Daily and periodic housekeeping services for homes, offices, societies, and commercial spaces.</p>
+        <form class="booking-form" onsubmit="return sendToWhatsApp(event, 'Housekeeping Services')">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="date" name="date" required>
+          <textarea name="address" placeholder="Your Address"></textarea>
+          <button type="submit">Book Housekeeping</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Service 5 -->
+    <div class="service-card">
+      <div class="service-image">
+        <img src="img/Water Tank Cleaning.png" alt="Water Tank Cleaning">
+      </div>
+      <div class="service-content">
+        <h3>Water Tank Cleaning</h3>
+        <p>Professional water tank cleaning and disinfection to ensure safe and hygienic water storage.</p>
+        <form class="booking-form" onsubmit="return sendToWhatsApp(event, 'Water Tank Cleaning')">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="date" name="date" required>
+          <textarea name="address" placeholder="Your Address"></textarea>
+          <button type="submit">Book Water Tank Cleaning</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>© 2025 Tanishka Enterprises</footer>
+
+<a href="https://wa.me/919099699611" class="whatsapp-float">💬</a>
+<a href="tel:+919099699611" class="call-float">📞</a>
+
+<!-- WhatsApp Script -->
+<script>
+function sendToWhatsApp(e, service) {
+  e.preventDefault();
+
+  const form = e.target;
+  const name = form.querySelector('input[name="name"]').value;
+  const phone = form.querySelector('input[name="phone"]').value;
+  const date = form.querySelector('input[name="date"]').value;
+  const address = form.querySelector('textarea[name="address"]').value;
+
+  const msg = `*New Booking - Tanishka Enterprises*%0AService: ${service}%0AName: ${name}%0APhone: ${phone}%0ADate: ${date}%0AAddress: ${address}`;
+
+  const url = `https://wa.me/919099699611?text=${msg}`;
+  window.open(url, '_blank');
+
+  return false;
+}
+</script>
+
+</body>
+</html>
